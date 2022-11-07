@@ -3,5 +3,5 @@
 ```gradle
 BASE_API="..."
 ```
-* google-services.json at the app module level with data from Firebase
+* **google-services.json** at the app module level with data from Firebase
 
